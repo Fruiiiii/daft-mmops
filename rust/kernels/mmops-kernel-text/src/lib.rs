@@ -15,5 +15,8 @@
 mod arrow;
 mod special_characters;
 
+#[cfg(test)]
+mod kernel_bench;
+
 pub use arrow::{ArrowStringBuffers, Error, FilterMask};
 pub use special_characters::{count_specials_and_chars, special_characters_filter_arrow};

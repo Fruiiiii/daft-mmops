@@ -83,7 +83,7 @@ fn is_special_codepoint(cp: u32) -> bool {
 /// This is the fallback for non-AArch64 targets and non-ASIMD CPUs, the short
 /// string path on AArch64 (measured faster than the byte-stepping tail on
 /// AArch64), and the parity anchor for the AArch64 block pipeline.
-fn count_specials_and_chars_scalar(text: &str) -> (usize, usize) {
+pub(crate) fn count_specials_and_chars_scalar(text: &str) -> (usize, usize) {
     let mut specials = 0usize;
     let mut chars = 0usize;
     for ch in text.chars() {
